@@ -1,8 +1,13 @@
-AI-Powered Role-Based Task Management System
+# 🚀 TaskFlow AI
+### AI-Powered Role-Based Task Management System
 
-TaskFlow AI is a full-stack task management application that combines role-based access control, task management, and an AI-powered chatbot using Retrieval-Augmented Generation (RAG).
+A full-stack task management platform that combines **Role-Based Access Control (RBAC)** with an intelligent **AI-powered chatbot using Retrieval-Augmented Generation (RAG)**.
 
-The application provides separate functionalities for Admins, Managers, and Employees, allowing teams to manage tasks efficiently while using AI to retrieve contextual information and get intelligent responses about their tasks and team activities.
+TaskFlow AI streamlines team collaboration through dedicated dashboards for Admins, Managers, and Employees. It enables efficient task assignment, tracking, and management while providing an AI assistant that retrieves relevant application data to answer queries, summarize team activities, and deliver contextual insights based on user permissions.
+
+**Built With:** React.js | Python | FastAPI | SQLAlchemy | Google Gemini | LangChain | ChromaDB
+
+
 
 ## 🚀 Live Demo
 
