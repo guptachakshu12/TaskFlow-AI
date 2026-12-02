@@ -13,6 +13,11 @@ The application provides separate functionalities for Admins, Managers, and Empl
 | API Documentation (Swagger) | https://taskflow-backend-6myt.onrender.com/docs |
 | GitHub Repository | https://github.com/guptachakshu12/TaskFlow-AI |
 
+
+## 📸 Application Screenshots
+![Uploading Screenshot 2026-12-02 184603.png…]()
+
+
 ## ✨ Key Features
 
 ### 1. Role-Based Access Control
