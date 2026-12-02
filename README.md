@@ -15,7 +15,8 @@ The application provides separate functionalities for Admins, Managers, and Empl
 
 
 ## 📸 Application Screenshots
-![Uploading Screenshot 2026-12-02 184603.png…]()
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 184603" src="https://github.com/user-attachments/assets/50edbe47-9d09-4009-a364-b2c28913d4c0" />
+
 
 
 ## ✨ Key Features
