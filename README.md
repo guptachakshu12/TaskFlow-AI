@@ -1,4 +1,4 @@
-# TaskFlow AI – AI-Powered Role-Based Task Management System
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c3e9c379-e61f-4fdd-85c7-a50c623dec0a" /># TaskFlow AI – AI-Powered Role-Based Task Management System
 
 TaskFlow AI is a full-stack task management application that combines role-based access control, task management, and an AI-powered chatbot using Retrieval-Augmented Generation (RAG).
 
@@ -14,8 +14,23 @@ The application provides separate functionalities for Admins, Managers, and Empl
 | GitHub Repository | https://github.com/guptachakshu12/TaskFlow-AI |
 
 
-## 📸 Application Screenshots
+## 📸 Screenshots
+
+## 📸 LOGIN PORTAL
 <img width="1920" height="1080" alt="Screenshot 2026-12-02 184603" src="https://github.com/user-attachments/assets/50edbe47-9d09-4009-a364-b2c28913d4c0" />
+
+## 📸 ADMIN DASHBOARD: 
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 185042" src="https://github.com/user-attachments/assets/325f5309-0382-46af-9569-b8329c2eb67d" />
+
+## 📸 MANAGER DASHBOARD
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 185348" src="https://github.com/user-attachments/assets/13dc47cb-2f0b-4cb9-b341-82c116b48363" />
+
+## 📸 EMPLOYEE DASHBOARD
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 185539" src="https://github.com/user-attachments/assets/13a6c3a1-fd97-40d2-9f4d-80ce17611225" />
+
+
+
+
 
 
 
